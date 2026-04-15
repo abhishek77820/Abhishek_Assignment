@@ -1,0 +1,32 @@
+// problem 1 output
+
+354af619bb1d\redhat.java\jdt_ws\Abhishek_kumar-assignment_de5173d8\bin NodesAtDistance_Problem1 "
+
+Nodes at distance 2 : 7
+nodes at distance 1 : 3
+Node at distance 0 : 1
+
+C:\Users\pc\Desktop\Abhishek_kumar-assignment>
+
+
+
+// output probem no - 2
+
+354af619bb1d\redhat.java\jdt_ws\Abhishek_kumar-assignment_de5173d8\bin bitcoinInWords_Problem2 "
+
+API Response: {"bitcoin":{"usd":74696,"inr":6967484,"eur":63287}}
+Bitcoin Price in INR (number):6967484
+Bitcoin price in INR (words): Sixty Nine Lakh Sixty Seven Thousand FourHundred and Eighty Four
+
+C:\Users\pc\Desktop\Abhishek_kumar-assignment>ree
+
+
+
+// problem 3 output
+
+354af619bb1d\redhat.java\jdt_ws\Abhishek_kumar-assignment_de5173d8\bin orChard_Problem3 "
+
+Orchard sizes: 
+5 3 
+
+C:\Users\pc\Desktop\Abhishek_kumar-assignment>
